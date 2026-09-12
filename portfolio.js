@@ -25,7 +25,7 @@ const typingElement = document.querySelector(".typing");
 
 const words = [
     "Full Stack Developer",
-    "Ui / Ux Desingner"
+    // "Ui / Ux Desingner"
     // "Web Developer",
     // // "Python Developer",
     // // "Django Developer"
